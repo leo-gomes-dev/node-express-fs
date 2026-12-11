@@ -1,0 +1,9 @@
+{
+  "users": [
+    {
+      "id": "a8fbc196-ee89-4da5-be98-53e4876fed9e",
+      "email": "leo@teste.com",
+      "password": 123456
+    }
+  ]
+}
